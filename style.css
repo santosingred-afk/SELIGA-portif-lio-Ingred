@@ -1,0 +1,30 @@
+body{
+  background:#C8A2C8;
+}
+  strong{
+    color:purple
+}
+h1{ color:#800020
+  text-aling:center;
+  span{
+    border: 1px solid #052570
+      padding:10px
+  }
+}
+h2{
+  text-aling:center;
+}
+img{
+  display: block;
+  width: 100%
+  height: auto;
+  max-wight
+  margin-left: auto;
+  margin-right: auto;
+}
+footer{
+  text-aling:center;
+  strong{
+    color:#4462AB;
+  }
+}
